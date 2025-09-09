@@ -1,0 +1,19 @@
+Employee Management System:-
+----------------------------
+Developing without using database:-
+-----------------------------------
+
+Skill Set:-
+-----------
+1.Collection of framework
+2.DataBase MySQL
+3.C---Create the Employee in Database.
+  R---Read the Employee Data from the Database.
+  u---Update the employee data based on the id.
+  d---Delete the Employee data based on the id.
+4.JDBC(Java DataBase Connectivity)
+
+
+Steps:-
+-------
+1.Create the model class for the Employee
